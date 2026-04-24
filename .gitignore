@@ -1,0 +1,36 @@
+# General
+node_modules/
+.DS_Store
+*.log
+logs/
+dist/
+build/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Backend
+backend/node_modules/
+backend/.env
+backend/logs/
+backend/backups/
+backend/uploads/
+backend/startup_error.txt
+
+# Frontend
+frontend/node_modules/
+frontend/.env
+frontend/build/
+
+# Database
+database/*.sql.bak
+database/backup_scipt.sh
+
+# VS Code
+.vscode/
+
+# Package manager
+package-lock.json
+# (Exclude if you want users to use the same versions, but often kept in repo)
